@@ -155,7 +155,8 @@ main { max-width: 1040px; margin: 0 auto; padding: 0 var(--s2) var(--s8); }
 .meta { font-size: 0.95rem; color: var(--muted); }
 .summary { flex-grow: 1; }
 .card-foot { padding-top: var(--s2); border-top: 2px dashed var(--peri-2); }
-.card-foot a { font-weight: 700; }
+.card-foot { display: flex; flex-wrap: wrap; gap: 0 var(--s3); }
+.card-foot a { font-weight: 700; display: inline-flex; align-items: center; min-height: 44px; }
 .more summary {
   cursor: pointer; font-weight: 700; color: var(--ink-2);
   min-height: 44px; display: flex; align-items: center; gap: var(--s1);
@@ -183,6 +184,8 @@ main { max-width: 1040px; margin: 0 auto; padding: 0 var(--s2) var(--s8); }
   font-size: 1.4rem;
 }
 .cert-name { display: block; font-weight: 700; }
+.certs-more { margin-top: var(--s3); }
+.certs-more a { font-weight: 700; display: inline-flex; align-items: center; min-height: 44px; }
 
 /* Contact */
 .contact-card { display: flex; flex-direction: column; gap: var(--s3); }

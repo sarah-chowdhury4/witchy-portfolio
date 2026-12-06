@@ -7,8 +7,9 @@ export const POTION: Record<string, number> = {
   'python': 4, 'java': 8, 'javascript': 7, 'php': 2, 'c': 10, 'sql': 3, 'tailwind': 5,
   'ml': 1, 'nlp': 6, 'llm': 0, 'data-quality': 9,
   'google-cloud': 5, 'mentoring': 1, 'quality-review': 6, 'video-editing': 0,
+  'typescript': 3, 'devops': 9,
   'healthcare': 0, 'food': 8, 'discovery': 7, 'tech': 3,
-  'games': 2, 'education': 4, 'media': 1, 'systems': 10,
+  'games': 2, 'education': 4, 'media': 1, 'systems': 10, 'research': 6,
 };
 
 export const ASSET = (name: string) => `${import.meta.env.BASE_URL}assets/${name}`;

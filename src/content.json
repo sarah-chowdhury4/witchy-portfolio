@@ -3,7 +3,7 @@
   "title": "Aspiring Platform & Operations Engineer",
   "about": [
     "I'm a Computer Science student at BRAC University (graduating Feb 2027), working toward platform engineering and operations.",
-    "I like systems that are reliable, checked and well documented. My thesis pipeline has controls and audits built in, and as a volunteer Track Lead I guide 21 scholars through Google Cloud certification prep.",
+    "I like systems that are reliable, checked and well documented. My thesis pipeline has controls and audits built in, and as a volunteer Track Lead I guided 21 scholars through Google Cloud certification prep.",
     "AZ-900 certified · Google Cloud Computing Foundations completed."
   ],
   "contact": {
@@ -19,7 +19,11 @@
         "Microsoft Azure",
         "Docker",
         "Linux / shell",
-        "Git"
+        "Git",
+        "Terraform",
+        "GitHub Actions (CI/CD)",
+        "AWS Amplify",
+        "Firebase"
       ]
     },
     {
@@ -28,6 +32,7 @@
         "Python (TensorFlow, Pandas, Scikit-learn)",
         "Java",
         "JavaScript",
+        "TypeScript",
         "PHP",
         "SQL"
       ]
@@ -41,7 +46,10 @@
         "Prompting (zero-shot, few-shot, chain-of-thought)",
         "NLP",
         "Text classification",
-        "Ollama"
+        "Ollama",
+        "LLM APIs (Gemini, xAI Grok, NVIDIA NIM)",
+        "Structured output (JSON schema)",
+        "SigLIP / BGE embeddings"
       ]
     },
     {
@@ -57,43 +65,149 @@
   ],
   "projects": [
     {
+      "name": "ScholarScope",
+      "kind": "Google Cloud Launchpad Showcase · Fall 2026",
+      "tech": [
+        "Angular",
+        "TypeScript",
+        "Firebase",
+        "Terraform",
+        "Google Cloud",
+        "Gemini",
+        "NVIDIA NIM"
+      ],
+      "summary": "A scholarship tracker that turns official guidelines into checklists for students. Every AI-extracted requirement quotes the exact sentence it came from and is labelled From source, Needs review or Unverified.",
+      "points": [
+        "I was lead developer (team of 3).",
+        "Built the Gemini extraction and verification, daily re-checks of scholarship pages with change alerts, AI checks of students' documents, essay drafting from the student's own notes, deadlines in each scholarship's time zone, and an admin dashboard with an audit log.",
+        "Wrote the Google Cloud infrastructure in Terraform (Cloud Run, Cloud Storage, Cloud Tasks, Secret Manager) with automated security and cost checks.",
+        "267 passing tests."
+      ],
+      "link": "https://github.com/sarah-chowdhury4/scholar-scope",
+      "demo": "https://youtu.be/PK8dkiaQhP4",
+      "tags": [
+        "typescript",
+        "google-cloud",
+        "llm",
+        "devops",
+        "data-quality",
+        "education"
+      ]
+    },
+    {
       "name": "LLM-Based Semantic Augmentation in Multimodal Classification",
       "kind": "Undergraduate thesis · expected Jan 2027",
       "tech": [
         "Python",
         "Qwen3-VL",
+        "Gemma",
+        "Ollama",
         "LLM evaluation"
       ],
+      "summary": "Classifies the information type of each line in players' voice chat (6 classes) from the line, its context and a screenshot. Best model: 0.754 macro-F1, against 0.53 from asking the vision-language model for the label directly.",
+      "stationSummary": "Classifies each line of players' game voice chat (6 information types) from the line, its context and a game screenshot. Best model: 0.754 macro-F1, against 0.53 from asking the vision-language model for the label directly.",
       "points": [
-        "Built and quality-checked a pipeline where a vision-language model describes game frames and dialogue to improve classification; led most of the engineering.",
-        "Compared prompting and fusion strategies on 1,600 items; adding descriptions raised macro-F1 from 0.505 to 0.630.",
-        "Checked quality with a shuffled-description control, model–human agreement (κ = 0.44) and label-leakage audits; found and fixed a calibration error in late fusion."
+        "A Python benchmark comparing 4 prompting strategies and early, late, compressed and cross-attention fusion, evaluated with session-grouped cross-validation, bootstrap confidence intervals and shuffled-description controls.",
+        "Redesigning the dialogue encoding raised dialogue-only macro-F1 from 0.46 to 0.71.",
+        "94 preregistered experiments, 27,320 model generations with zero errors."
       ],
-      "link": "https://github.com/sarah-chowdhury4",
-      "summary": "Measured how vision-language model descriptions improve a multimodal classifier: macro-F1 rose from 0.505 to 0.630.",
       "tags": [
         "python",
         "llm",
+        "ml",
         "data-quality",
+        "research",
         "games"
-      ],
-      "stationSummary": "Used game data (frames and dialogue) to test how vision-language model descriptions improve a multimodal classifier: macro-F1 rose from 0.505 to 0.630."
+      ]
     },
     {
-      "name": "Question and Answer Text Classification",
-      "kind": "Course project",
+      "name": "Countersign",
+      "kind": "Grok bot hackathon",
       "tech": [
-        "TensorFlow",
-        "Scikit-learn",
-        "Word2Vec"
+        "Python",
+        "xAI Grok API",
+        "Stripe API",
+        "GitHub Actions"
       ],
-      "points": [],
-      "link": "https://github.com/sarah-chowdhury4",
-      "summary": "Prepared labeled text data and tuned neural and recurrent classifiers to 70% test accuracy.",
+      "summary": "AI research agents can request lab money for cloud computing, but only the professor can release it.",
+      "points": [
+        "Stripe holds the money until approved, and no one can approve their own request.",
+        "The spending limit is enforced in code rather than in the prompt.",
+        "49 tests in CI."
+      ],
+      "link": "https://github.com/sarah-chowdhury4/counter-sign",
       "tags": [
         "python",
-        "ml",
-        "nlp"
+        "llm",
+        "devops",
+        "research"
+      ]
+    },
+    {
+      "name": "Et Al.",
+      "kind": "Flip the Switch hackathon",
+      "tech": [
+        "Multi-agent AI",
+        "Docker",
+        "Python"
+      ],
+      "summary": "A research team room where AI agents find papers, plan and run experiments, and the supervisor approves every step before anything runs.",
+      "points": [],
+      "link": "https://github.com/sarah-chowdhury4/et-al",
+      "demo": "https://youtu.be/ZGYTCWU7ewU",
+      "tags": [
+        "python",
+        "llm",
+        "devops",
+        "research"
+      ]
+    },
+    {
+      "name": "This portfolio",
+      "kind": "AWS Student Builder Challenge: Build Your Tech Superpower",
+      "tech": [
+        "TypeScript",
+        "Vite",
+        "AWS Amplify"
+      ],
+      "summary": "Deployed on AWS Amplify Hosting with automatic builds on every push to GitHub.",
+      "points": [],
+      "link": "https://github.com/sarah-chowdhury4/witchy-portfolio",
+      "tags": [
+        "typescript",
+        "devops",
+        "games"
+      ]
+    },
+    {
+      "name": "xv6 Operating System",
+      "kind": "Course project",
+      "tech": [
+        "C",
+        "xv6"
+      ],
+      "summary": "Small operating system built on xv6.",
+      "points": [],
+      "link": "https://github.com/sarah-chowdhury4",
+      "tags": [
+        "c",
+        "systems"
+      ]
+    },
+    {
+      "name": "Compiler",
+      "kind": "Course project",
+      "tech": [
+        "C",
+        "Flex",
+        "Bison"
+      ],
+      "summary": "Compiler built with Flex, Bison and C.",
+      "points": [],
+      "link": "https://github.com/sarah-chowdhury4",
+      "tags": [
+        "c",
+        "systems"
       ]
     },
     {
@@ -125,7 +239,7 @@
         "Tailwind"
       ],
       "points": [],
-      "link": "https://github.com/sarah-chowdhury4",
+      "link": "https://github.com/sarah-chowdhury4/PocketFinds",
       "summary": "MERN-stack web app; I built backend and frontend features.",
       "tags": [
         "javascript",
@@ -136,34 +250,20 @@
       ]
     },
     {
-      "name": "Compiler",
+      "name": "Question and Answer Text Classification",
       "kind": "Course project",
       "tech": [
-        "C",
-        "Flex",
-        "Bison"
+        "TensorFlow",
+        "Scikit-learn",
+        "Word2Vec"
       ],
-      "summary": "Compiler built with Flex, Bison and C.",
       "points": [],
       "link": "https://github.com/sarah-chowdhury4",
+      "summary": "Prepared labeled text data and tuned neural and recurrent classifiers to 70% test accuracy.",
       "tags": [
-        "c",
-        "systems"
-      ]
-    },
-    {
-      "name": "xv6 Operating System",
-      "kind": "Course project",
-      "tech": [
-        "C",
-        "xv6"
-      ],
-      "summary": "Small operating system built on xv6.",
-      "points": [],
-      "link": "https://github.com/sarah-chowdhury4",
-      "tags": [
-        "c",
-        "systems"
+        "python",
+        "ml",
+        "nlp"
       ]
     }
   ],
@@ -172,11 +272,12 @@
       "role": "Track Lead",
       "org": "Mentor Me Collective",
       "type": "Volunteer, remote",
-      "dates": "Aug 2026 – Present",
+      "dates": "Aug 2026 – Nov 2026",
       "points": [
-        "Review scholars' slides for quality and completeness before weekly sessions, flagging issues ahead of deadlines.",
-        "Guide 21 scholars through Google Cloud certification preparation via Slack and one-on-one office hours.",
-        "Maintain attendance and engagement spreadsheets the team uses to decide on scholar participation."
+        "Led a Google Cloud Computing Foundations certification track for 21 scholars.",
+        "Co-hosted weekly review sessions with the other track leads and ran office hours for scholars stuck on labs.",
+        "Hosted an AMA with Christopher Duncan, a Customer Engineer at Google, on breaking into tech.",
+        "Tracked attendance and engagement with the MMC team; the records decided who continued."
       ],
       "tags": [
         "google-cloud",
@@ -223,8 +324,25 @@
     {
       "name": "Google Cloud Computing Foundations",
       "issuer": "Google Cloud"
+    },
+    {
+      "name": "Build a Secure Google Cloud Network",
+      "issuer": "Google Cloud · Skill badge"
+    },
+    {
+      "name": "Implement Load Balancing on Compute Engine",
+      "issuer": "Google Cloud · Skill badge"
+    },
+    {
+      "name": "Set Up an App Dev Environment on Google Cloud",
+      "issuer": "Google Cloud · Skill badge"
+    },
+    {
+      "name": "Prepare Data for ML APIs on Google Cloud",
+      "issuer": "Google Cloud · Skill badge"
     }
   ],
+  "badges": "https://www.credly.com/users/sarah-chowdhury.c078b565",
   "highlights": [
     {
       "value": "2",
@@ -239,7 +357,7 @@
       "label": "students tutored in Java"
     },
     {
-      "value": "1,600",
+      "value": "5,636",
       "label": "items in thesis evaluation"
     }
   ],
@@ -320,6 +438,16 @@
       "kind": "skill"
     },
     {
+      "id": "typescript",
+      "label": "TypeScript",
+      "kind": "skill"
+    },
+    {
+      "id": "devops",
+      "label": "DevOps & CI/CD",
+      "kind": "skill"
+    },
+    {
       "id": "healthcare",
       "label": "Healthcare",
       "kind": "topic"
@@ -357,6 +485,11 @@
     {
       "id": "systems",
       "label": "Systems",
+      "kind": "topic"
+    },
+    {
+      "id": "research",
+      "label": "Research",
       "kind": "topic"
     }
   ],

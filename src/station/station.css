@@ -199,6 +199,7 @@
 .potion-kind { font-size: 0.8rem; color: #c0c9ee; }
 .potion-body a { color: #c0c9ee; font-weight: 700; text-underline-offset: 3px; }
 .potion-body a:hover { color: var(--cream); }
+.potion-body a + a { margin-left: 1.25em; }
 .fizzle-line { margin: 8px 0 12px; font-style: italic; }
 .fizzle-hint { margin: 0 0 12px; color: #c0c9ee; }
 .st-result .st-btn { font-size: 1.2rem; padding: 0 14px; background: transparent; color: var(--cream); }

@@ -14,11 +14,13 @@ import { playPop, playSparkle } from './sounds';
 type Flask = (typeof content.flasks)[number];
 
 export interface Entry {
-  name: string; kind: string; summary: string; tech: string[]; link?: string; tags: string[];
+  name: string; kind: string; summary: string; tech: string[]; link?: string; demo?: string; tags: string[];
 }
 const ENTRIES: Entry[] = [
   ...content.projects.map((p) => ({
-    name: p.name, kind: p.kind, tech: p.tech, link: p.link, tags: p.tags,
+    name: p.name, kind: p.kind, tech: p.tech, tags: p.tags,
+    link: 'link' in p && typeof p.link === 'string' ? p.link : undefined,
+    demo: 'demo' in p && typeof p.demo === 'string' ? p.demo : undefined,
     // a project can carry a station-only summary (e.g. the thesis mentions its game data)
     summary: ('stationSummary' in p && typeof p.stationSummary === 'string') ? p.stationSummary : p.summary,
   })),
@@ -261,6 +263,8 @@ function potionCard(e: Entry) {
       h('p', {}, e.summary),
       ...(e.link ? [h('a', { href: e.link, target: '_blank', rel: 'noopener noreferrer' },
         'GitHub →', h('span', { class: 'sr-only' }, ` ${e.name} (opens in a new tab)`))] : []),
+      ...(e.demo ? [h('a', { href: e.demo, target: '_blank', rel: 'noopener noreferrer' },
+        'Demo video →', h('span', { class: 'sr-only' }, ` ${e.name} (opens in a new tab)`))] : []),
     ),
   );
 }

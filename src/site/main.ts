@@ -66,12 +66,22 @@ function render() {
             el('ul', { class: 'points' }, ...p.points.map((t) => el('li', {}, t))),
           )
         : null;
+      // not every project has a repo or a demo
+      const link = 'link' in p && typeof p.link === 'string' ? p.link : '';
+      const demo = 'demo' in p && typeof p.demo === 'string' ? p.demo : '';
+      const foot = link || demo
+        ? el('ul', { class: 'card-foot plain' },
+            link ? el('li', {}, extLink(link, 'GitHub', `: ${p.name}`)) : null,
+            demo ? el('li', {}, extLink(demo, 'Demo video', `: ${p.name}`)) : null,
+          )
+        : null;
       return el('article', { class: 'card project' },
         el('p', { class: 'meta' }, p.kind),
         el('h3', {}, p.name),
         chips(p.tech, 'chips small'),
         el('p', { class: 'summary' }, p.summary),
         more,
+        foot,
       );
     }),
   );
@@ -99,6 +109,8 @@ function render() {
       ),
     ),
   );
+
+  fill('badges', extLink(content.badges, 'See all my badges on Credly'));
 
   const { email, github, linkedin } = content.contact;
   fill(
