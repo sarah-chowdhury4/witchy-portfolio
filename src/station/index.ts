@@ -317,9 +317,13 @@ function showResult(root: HTMLElement, a: string, b: string) {
     const tryBtn = h('button', { type: 'button', class: 'st-btn st-try' },
       `Try ${LABEL.get(tip.keep)} + ${LABEL.get(tip.partner)}`);
     tryBtn.addEventListener('click', () => {
+      // load the suggested pair into the cauldron; the visitor brews it themselves
+      playPop();
       root.dispatchEvent(new CustomEvent('station:set-picks', { detail: [tip.keep, tip.partner] }));
-      showResult(root, tip.keep, tip.partner);
-      root.querySelector<HTMLElement>('.st-result')?.focus();
+      out.classList.remove('is-fizzle');
+      out.replaceChildren(h('p', { class: 'st-empty' },
+        `${LABEL.get(tip.keep)} + ${LABEL.get(tip.partner)} are in the cauldron. Press Brew to mix them.`));
+      root.querySelector<HTMLButtonElement>('.st-brew-btn')?.focus();
     });
     nodes.push(h('p', { class: 'fizzle-hint' }, 'Hint: one of these works with something else.'), tryBtn);
   }
