@@ -2,7 +2,7 @@
 
 **Live site:** https://main.d3torq8kgl7g85.amplifyapp.com/
 
-The portfolio of **Sarah Chowdhury**, aspiring platform and operations engineer, built for the
+The portfolio of **Sarah Chowdhury**, aspiring platform, operations and applied AI engineer, built for the
 **AWS Student Builder Challenge: Build Your Tech Superpower** and hosted on **AWS Amplify Hosting**.
 
 It has two parts:

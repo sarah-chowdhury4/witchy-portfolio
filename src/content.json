@@ -1,8 +1,8 @@
 {
   "name": "Sarah Chowdhury",
-  "title": "Aspiring Platform & Operations Engineer",
+  "title": "Aspiring Platform, Operations & Applied AI Engineer",
   "about": [
-    "I'm a Computer Science student at BRAC University (graduating Feb 2027), working toward platform engineering and operations.",
+    "I'm a Computer Science student at BRAC University (graduating Feb 2027), working toward platform engineering, operations and applied AI.",
     "I like systems that are reliable, checked and well documented. My thesis pipeline has controls and audits built in, and as a volunteer Track Lead I guided 21 scholars through Google Cloud certification prep.",
     "AZ-900 certified · Google Cloud Computing Foundations completed."
   ],
@@ -533,7 +533,7 @@
         "systems"
       ],
       "title": "Where I'm heading",
-      "text": "I want to work in platform engineering and operations: keeping systems reliable, automated and well documented, so other people can build with confidence."
+      "text": "I want to work in platform engineering, operations and applied AI: keeping systems reliable, automated and well documented, so other people can build with confidence."
     },
     {
       "pair": [
